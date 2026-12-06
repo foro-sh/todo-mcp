@@ -8,3 +8,7 @@ dependencies = [
     "fastmcp>=3.4",
     "pydantic>=2",
 ]
+
+[tool.foro]
+# package.json is release tooling only; this is the MCP server.
+runtime = "python"
