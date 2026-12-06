@@ -1,3 +1,9 @@
+## [0.1.1](https://github.com/foro-sh/todo-mcp/compare/v0.1.0...v0.1.1) (2026-12-06)
+
+### Bug Fixes
+
+* set foro runtime in pyproject.toml ([#8](https://github.com/foro-sh/todo-mcp/issues/8)) ([7fab052](https://github.com/foro-sh/todo-mcp/commit/7fab052260c0a54d343d83d14f456df8393c14f3))
+
 ## [0.1.0](https://github.com/foro-sh/todo-mcp/compare/v0.0.0...v0.1.0) (2026-11-12)
 
 ### Features
