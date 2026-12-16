@@ -1,3 +1,9 @@
+## [0.1.2](https://github.com/foro-sh/todo-mcp/compare/v0.1.1...v0.1.2) (2026-12-16)
+
+### Bug Fixes
+
+* require mcp 1.30 so closed and refused sessions are freed ([#10](https://github.com/foro-sh/todo-mcp/issues/10)) ([8213ad5](https://github.com/foro-sh/todo-mcp/commit/8213ad512abc4f43300ccf49a56bce8c8d2caaa8)), closes [#3300](https://github.com/foro-sh/todo-mcp/issues/3300) [#3228](https://github.com/foro-sh/todo-mcp/issues/3228)
+
 ## [0.1.1](https://github.com/foro-sh/todo-mcp/compare/v0.1.0...v0.1.1) (2026-12-06)
 
 ### Bug Fixes
