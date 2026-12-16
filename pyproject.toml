@@ -6,6 +6,8 @@ requires-python = ">=3.12"
 dependencies = [
     # 3.4+ for the MCP Apps helpers (fastmcp.apps) the `ui://` view uses.
     "fastmcp>=3.4",
+    # 1.30+ deregisters DELETEd and refused sessions (python-sdk #3228, #3300).
+    "mcp>=1.30",
     "pydantic>=2",
 ]
 
